@@ -1,11 +1,11 @@
-[![Kotlin](https://img.shields.io/badge/kotlin-2.4.21-blue.svg?logo=kotlin)](http://kotlinlang.org)
-[![Ktor](https://img.shields.io/badge/ktor-3.6.1-blue.svg)](https://github.com/ktorio/ktor)
+[![Kotlin](https://img.shields.io/badge/kotlin-2.5.0-blue.svg?logo=kotlin)](http://kotlinlang.org)
+[![Ktor](https://img.shields.io/badge/ktor-3.6.3-blue.svg)](https://github.com/ktorio/ktor)
 [![Build](https://github.com/raharrison/kotlin-ktor-exposed-starter/workflows/Build/badge.svg)](https://github.com/raharrison/kotlin-ktor-exposed-starter/actions/workflows/build.yml)
 [![codecov](https://codecov.io/gh/raharrison/kotlin-ktor-exposed-starter/branch/master/graph/badge.svg?token=v2k9oObm0C)](https://codecov.io/gh/raharrison/kotlin-ktor-exposed-starter)
 
 ## Starter project to create a simple RESTful web service in Kotlin
 
-**Updated for Kotlin 2.4.21, Ktor 3.6.1 and Exposed 1.6.0**
+**Updated for Kotlin 2.5.0, Ktor 3.6.3 and Exposed 1.6.2**
 
 Companion article: <https://ryanharrison.co.uk/2018/04/14/kotlin-ktor-exposed-starter.html>
 
@@ -24,7 +24,7 @@ Companion article: <https://ryanharrison.co.uk/2018/04/14/kotlin-ktor-exposed-st
  - [H2](https://github.com/h2database/h2database) - Embeddable database
  - [HikariCP](https://github.com/brettwooldridge/HikariCP) - High performance JDBC connection pooling
  - [Flyway](https://flywaydb.org/) - Database migrations
- - [JUnit 5](https://junit.org/junit5/), [AssertJ](http://joel-costigliola.github.io/assertj/)
+ - [JUnit 6](https://junit.org/), [AssertJ](http://joel-costigliola.github.io/assertj/)
    and [Rest Assured](http://rest-assured.io/) for testing
  - [Kover](https://github.com/Kotlin/kotlinx-kover) for code coverage, publishing
    to [Codecov](https://about.codecov.io/) through GitHub Actions

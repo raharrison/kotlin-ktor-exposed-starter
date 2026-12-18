@@ -3,7 +3,8 @@ FROM gradle:9-jdk25 AS build
 USER gradle
 WORKDIR /app
 
-COPY build.gradle settings.gradle ./
+COPY build.gradle.kts settings.gradle gradle.properties ./
+COPY gradle/libs.versions.toml ./gradle/
 COPY src/ ./src
 
 RUN gradle installDist --no-daemon
